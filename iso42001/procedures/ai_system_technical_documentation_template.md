@@ -25,7 +25,7 @@
 | (e) Target hardware   |                                      |
 | (f) Product images    | [If the AI system is a component of products: external features, marking, internal layout] |
 | (g) Deployer user interface | [Basic description]            |
-| (h) Instructions for use | [Link to the instructions for use] |
+| (h) Instructions for use | [Link to the instructions issued for this version] |
 | Application area      | [High-risk area of AI Act Annex III, or the Annex I product legislation — per the [Regulatory Compliance Strategy Policy](../../en18286/policies/regulatory_compliance_strategy_policy.md)] |
 | Conformity assessment procedure | [Procedure required by AI Act Article 43] |
 
@@ -38,7 +38,7 @@
 | (a) Development methods and steps | [Including third-party pre-trained systems or tools, and how they were used, integrated or modified — see the [Supplier Register](../../run/registers/suppliers_register.md)] |
 | (b) Design specifications | [General logic and algorithms; key design choices, rationale and assumptions, including about the persons or groups the system is used on; main classification choices; what the system optimises for and the relevance of its parameters; expected output and output quality; trade-offs made to meet the requirements] |
 | (c) System architecture | [How software components build on or feed into each other; computational resources used to develop, train, test and validate] |
-| (d) Data requirements | [Datasheets: training methods and techniques; training datasets, their provenance, scope and main characteristics; how data was obtained and selected; labelling and cleaning — see the Data section of the [impact assessment](ai_system_impact_assessment_template.md)] |
+| (d) Data requirements | [Identify the training, validation and test dataset versions or snapshots used. Include datasheets covering training methods, data provenance, scope, main characteristics, acquisition, selection, labelling and cleaning. See the Data section of the [impact assessment](ai_system_impact_assessment_template.md)] |
 | (e) Human oversight   | [Assessment of the oversight measures needed, and of the technical measures that help deployers interpret outputs — see the Human Oversight section of the [impact assessment](ai_system_impact_assessment_template.md)] |
 | (g) Validation and testing | [Procedures; validation and testing data and their main characteristics; metrics for accuracy, robustness, other requirements and potentially discriminatory impacts; link to the test logs and reports, dated and signed by the responsible persons, including for pre-determined changes] |
 | (h) Cybersecurity measures | [See the [Secure AI Development Policy](../policies/secure_ai_development_policy.md) and the [Secure Development Policy](../../policies/secure_development_policy.md)] |

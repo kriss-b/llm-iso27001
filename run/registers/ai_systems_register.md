@@ -8,6 +8,16 @@ Inventory of AI systems in use or under development. One row per system. Update 
 
 ---
 
+## Version history
+
+Add one row per version assessed for conformity or deployed, using the ID from the inventory above. Keep earlier rows. Each ID and version pair must be unique and link to a separate record completed from the [technical documentation template](../../iso42001/procedures/ai_system_technical_documentation_template.md).
+
+| AI System ID | Version | Technical documentation |
+|--------------|---------|-------------------------|
+| — | — | — |
+
+---
+
 ## Changelog
 
 | Version | Date | Owner | Approver | Changes |
