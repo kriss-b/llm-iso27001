@@ -1,6 +1,12 @@
 # AGENTS.md
 
-**Read first.** Read the entire repository before taking any action.
+**Read first.** Read these rules and any applicable local instructions. Select sources by task.
+
+- **Control** — Match the framework and exact ID. Read the SoA scope, legend, column headings, matching row and relevant linked material.
+- **Check** — Read the full check and inspect all required sources, including those named in prose. Reuse unchanged sources across checks.
+- **Record** — Start with the register or log, its headings and matching entries. Follow the relevant policy, procedure and template.
+
+Expand the search when scope or evidence is unclear. Before edits, search the repository for affected filenames and identifiers. Verify incoming references afterwards. Cover the full requested scope for audits, migrations and repository-wide checks.
 
 **Relative links.** All cross-references between documents use relative markdown links. Update them if files are moved or renamed.
 
