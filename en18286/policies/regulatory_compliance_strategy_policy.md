@@ -28,6 +28,22 @@ Before design starts, the following shall be determined for each AI system and r
 - **Post-market monitoring:** each AI system shall be monitored after placing on the market under a post-market monitoring plan.
 - **Serious incidents:** serious incidents shall be handled and reported under the [Incident Management Policy](../../policies/incident_management_policy.md) and the [Incident Response Plan](../../incidents/incident_response_plan.md).
 
+### Serious Incident Reporting
+
+Before release, the CISO and Legal shall determine whether and when [Article 73 of Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng) applies to the Company as provider. Record the applicable reporting route, including any sector-specific limits under Article 73(9) or (10), and agree with deployers how to escalate incidents immediately and exchange evidence.
+
+For a reportable incident, the CISO shall record when the Company and, where applicable, the deployer first became aware of it. The CISO shall coordinate notification to the market surveillance authority in each Member State where the incident occurred, or the designated authority where Article 73(10) applies. The maximum delays run from the time the provider or, where applicable, the deployer became aware of the incident, even if the investigation is still open.
+
+| Case | When to report | Maximum delay |
+|------|----------------|---------------|
+| Widespread infringement or an incident under Article 3(49)(b) | Immediately | 2 days |
+| Death | As soon as the provider or deployer suspects or establishes a causal link | 10 days |
+| Other serious incidents | Immediately once the provider establishes a causal link or considers one reasonably likely, taking severity into account | 15 days |
+
+If several cases apply, use the earliest reporting requirement. Submit an initial incomplete report if needed to meet the deadline and follow up with a complete report. Retain the submission times, recipients and report references with the incident record.
+
+Investigate without delay, assess the risk and take corrective action. Cooperate with the authorities and any relevant notified body. Inform the competent authorities before making investigative changes that could affect a later assessment of the cause.
+
 ### Essential Requirements
 
 | **Essential requirement** | **AI Act** | **Default approach** |
