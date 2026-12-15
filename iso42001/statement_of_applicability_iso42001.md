@@ -139,7 +139,7 @@ The following table tracks implementation of the mandatory ISO 42001:2023 clause
 |---------|-------|-------------|--------|--------|----------|
 | A.10.2 | Allocating responsibilities | Allocate AI-related responsibilities between parties. | ❓ TBC | ❓ TBC | [aims_policy.md](policies/aims_policy.md) |
 | A.10.3 | Suppliers | Manage suppliers involved in AI system activities. | ❓ TBC | ❓ TBC | [supplier_security_policy.md](../policies/supplier_security_policy.md) |
-| A.10.4 | Customers | Manage customer relationships for AI systems. | ❓ TBC | ❓ TBC | — |
+| A.10.4 | Customers | Manage customer relationships for AI systems. | ❓ TBC | ❓ TBC | [aims_policy.md](policies/aims_policy.md) |
 
 ---
 

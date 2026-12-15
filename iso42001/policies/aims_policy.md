@@ -216,6 +216,11 @@ The CTO monitors and measures AI management performance on an ongoing basis. Key
 ### 12.9 Continual Improvement
 Improvement opportunities are identified from all AIMS activities, including audits, incidents, risk assessments, management reviews, and performance monitoring. The CTO maintains a log of improvement opportunities, prioritises them based on risk and impact, and tracks their implementation.
 
+### 12.10 Customer Requirements
+For services supplied to or operated on behalf of customers, the owner listed in the [register](../../run/registers/ai_systems_register.md) shall record each customer's requirements before deployment and agree with them on permitted uses and responsibilities for human review, data handling and incident reporting.
+
+Before first use, the owner shall give the customer the Information for Users section of the [impact assessment](../procedures/ai_system_impact_assessment_template.md). The owner shall notify affected customers of material changes or withdrawal and reference the agreed requirements and dated evidence of each communication in the register's Notes field.
+
 ---
 
 ## 13. Risks of the AIMS
